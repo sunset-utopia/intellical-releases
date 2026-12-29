@@ -1,0 +1,10 @@
+{
+  "version": "0.13.1",
+  "pub_date": "2026-12-29T16:58:51.884Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/sunset-utopia/intellical-releases/releases/download/v0.13.1/IntelliCal-0.13.1-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSk1tTFVzRFlQVW51WG1kNmZWT1NPK1Y2MDhNYy84eks4WTlPWkI0d0tlaHgyTFdwNEtucUFZckJIK1M0bm9ad0F1cVBsVFB3NHlXdGpXOGk3OUo1Z25ZT3VVM2w5NkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYzNTI0CWZpbGU6SW50ZWxsaUNhbC0wLjEzLjEtU2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCjVsVGkzc2pJT3FyZWlUeHBYV1NmaEtMUHJvc0dxbVlJTEl0ZzJaQit0amtXaENoSW5SRzlScG9oOUNRcXQwVXkzOXJXRkx0T2VOaWluMm1EcFA5U0FRPT0K"
+    }
+  }
+}
