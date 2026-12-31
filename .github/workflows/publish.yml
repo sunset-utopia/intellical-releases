@@ -1,0 +1,23 @@
+name: Publish verified Windows build
+on:
+  push:
+    branches: [publish-v0.23.0]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check and publish release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          echo '134d6058802280a8085af9d210064c470c8fe1ee9ef0ee2e32f82b3096da6fe6  IntelliCal-0.23.0-Setup.exe' | sha256sum -c -
+          echo '09b8f20fa192aaf5eb3867f776f93b30e33eec54c2da3122391b0ab982a48177  latest.json' | sha256sum -c -
+          test "$(gh api repos/sunset-utopia/intellical-releases/releases/505429417 --jq .draft)" = true
+          gh release upload v0.23.0 IntelliCal-0.23.0-Setup.exe latest.json
+          gh release edit v0.23.0 --draft=false
